@@ -26,31 +26,15 @@ wheels = [
 ]
 
 [[package]]
-name = "django-rangefilter"
-version = "0.9.1"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "django" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/07/d0/1b863d7a1e10072726a42a03fb04b1794ae7f674c3e23504a5aab78e4289/django-rangefilter-0.9.1.tar.gz", hash = "sha256:a7c716407f5baa02aadc6ae8423c1ae8d5ef9a9d428c6889745df50ea3649bda", size = 24793, upload-time = "2022-09-09T18:31:49.2Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/26/d2/fabef4f7257e0e3b0d02a40b2bfbda935b5f9d75015bd077eadbe3ed1851/django_rangefilter-0.9.1-py3-none-any.whl", hash = "sha256:2c056bb713f69af7739ad0823a101a889182ee3676594eacf061b6e47dfcc12c", size = 52139, upload-time = "2022-09-09T18:31:47.015Z" },
-]
-
-[[package]]
 name = "project"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "django" },
-    { name = "django-rangefilter" },
 ]
 
 [package.metadata]
-requires-dist = [
-    { name = "django", specifier = "==5.2.*" },
-    { name = "django-rangefilter", specifier = ">=0.9.1" },
-]
+requires-dist = [{ name = "django", specifier = "==5.2.*" }]
 
 [[package]]
 name = "sqlparse"

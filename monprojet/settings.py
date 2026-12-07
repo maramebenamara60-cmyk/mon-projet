@@ -77,7 +77,7 @@ WSGI_APPLICATION = 'monprojet.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / '3A49.sqlite3', #generer .sqlite3
+        'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
 
@@ -104,7 +104,7 @@ AUTH_PASSWORD_VALIDATORS = [
 # Internationalization
 # https://docs.djangoproject.com/en/5.2/topics/i18n/
 
-LANGUAGE_CODE = 'fr'
+LANGUAGE_CODE = 'en-us'
 
 TIME_ZONE = 'UTC'
 
@@ -121,7 +121,4 @@ STATIC_URL = 'static/'
 # Default primary key field type
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
-DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField' #generation d un cle primaire par defaut
-MEDIA_URL = '/media/' # https://127.0.01:8080/media/prescription/ordonnance.pdf
-MEDIA_ROOT = BASE_DIR / 'media' #dossier physique /media/prescription/ordonnance.pdf
-AUTH_USER_MODEL='AccountApp.User'
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
